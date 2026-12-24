@@ -6,6 +6,8 @@
 
 ![Advisor console showing the question "which vector DB fits my workload?" above a grid of measurement evidence cards, flanked by a backend list and a trap catalog, with the caption "evidence in, advice out, nothing else"](docs/hero.jpg)
 
+**Real answers with the measured evidence behind them, on the product page: [kenimoto.dev/products/rag-db-advisor/](https://kenimoto.dev/products/rag-db-advisor/?utm_source=github&utm_medium=readme&utm_campaign=rag-db-advisor)**
+
 A RAG that answers RAG-stack questions — every claim backed by
 [rag-retriever-bench](https://github.com/kenimo49/rag-retriever-bench)
 measurements. Ask it which vector backend fits your workload, what a
